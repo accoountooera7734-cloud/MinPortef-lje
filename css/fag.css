@@ -1,0 +1,19 @@
+
+.fag-intro { margin: 40px 0 2rem; max-width: 60ch; }
+.fag-intro p { color: #8a95b8; }
+
+.project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    padding: 2rem 0;
+    border-top: 1px solid rgba(119, 203, 255, 0.3);
+}
+
+.project img { border: 1px solid #8a95b8; }
+.project h2 { margin-top: 0; }
+
+.ux { max-width: 65ch; }
+.ux h2 { margin-top: 2rem; }
+

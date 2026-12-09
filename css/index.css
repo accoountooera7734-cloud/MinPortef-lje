@@ -1,0 +1,56 @@
+.about-me {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.about-me-text {
+    max-width: 55ch;
+}
+
+.logomark {
+    width: 250px;
+    filter: drop-shadow(0 0 12px rgba(63, 182, 255, .7)) drop-shadow(0 0 40px rgba(63, 182, 255, .4));
+}
+
+#prosjekter {
+    margin-top: 4rem;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    display: block;
+    background: #17173b;
+    color: aliceblue;
+    text-decoration: none;
+    border: 1px solid transparent;
+    padding-bottom: 1rem;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3,
+.card p {
+    margin: .6rem 1rem 0;
+}
+
+.card p {
+    color: #8a95b8;
+    font-size: .95rem;
+}
+
+.card:hover {
+    border-color: rgba(119, 203, 255, 0.7);
+}

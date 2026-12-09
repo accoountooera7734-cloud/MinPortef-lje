@@ -1,0 +1,10 @@
+
+#cv { margin-top: 40px; }
+
+.cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2.5rem;
+}
+
+.cols h2 { color: #9292d3; }
